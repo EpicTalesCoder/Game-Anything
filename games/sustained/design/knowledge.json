@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "player": "A courtroom defense counsel representing clients under the U.S. Federal Rules of Evidence.",
+  "goal": "Decide whether to let each question stand, or call a timely, specific objection when the presented facts break a rule.",
+  "rules": [
+    {
+      "id": "K1",
+      "section": "611(c)",
+      "statement": "A question that suggests its answer is ordinarily barred when counsel questions its own witness on direct, and ordinarily allowed on cross-examination.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "The docket models friendly direct examination and opposing cross-examination, without hostile witnesses or preliminary background leading.",
+      "misconception": "Treat leading phrasing the same on direct and cross-examination.",
+      "dependsOn": [],
+      "verification": "Night Pharmacy Case direct leading questions vs cross-examination opening."
+    },
+    {
+      "id": "K2",
+      "section": "801(c), 802",
+      "statement": "Object when an out-of-court statement is offered to prove its truth and the scripted facts provide no exception.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "Night Pharmacy models clear inadmissible hearsay; hearsay exceptions and non-truth uses are tested separately.",
+      "misconception": "Allow a witness to repeat someone else's out-of-court claim to prove that claim is true.",
+      "dependsOn": [],
+      "verification": "Night Pharmacy hearsay questions in direct, cross, and auditor acts."
+    },
+    {
+      "id": "K3",
+      "section": "401–402",
+      "statement": "Object to an unrelated question whose answer makes no fact of consequence more or less probable.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "Night Pharmacy scripts clearly unrelated tangents rather than close relevance balancing.",
+      "misconception": "Let an unrelated question stand merely because the witness knows the answer.",
+      "dependsOn": [],
+      "verification": "Night Pharmacy irrelevant questions across pharmacist, courier, and auditor acts."
+    },
+    {
+      "id": "K4",
+      "section": "602",
+      "statement": "Challenge a fact witness asked to guess about events or motives outside the witness's personal knowledge.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "The auditor may testify to her own count and logs she inspected, not guess what happened overnight in her absence.",
+      "misconception": "Let an auditor speculate about another person's motive or conduct based on job title alone.",
+      "dependsOn": [],
+      "verification": "Night Pharmacy auditor act pairs first-hand inspection questions with overnight speculation."
+    },
+    {
+      "id": "K5",
+      "section": "404(b)(1)–(3)",
+      "statement": "Object to prior acts offered only to infer propensity; let a noticed prior act stand when offered for an independent purpose such as knowledge or motive.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "The Pier 9 docket stipulates pretrial notice and foundation for the non-propensity examples.",
+      "misconception": "Treat every prior act as admissible or every mention of a prior act as barred.",
+      "dependsOn": [],
+      "verification": "Pier 9 foreman act pairs propensity-only prior acts with noticed knowledge and motive uses."
+    },
+    {
+      "id": "K6",
+      "section": "803(2)",
+      "statement": "A statement relating to a startling event is admissible if made while the declarant remained under the stress of excitement.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "Docket facts specify whether stress persisted and whether the remark related to the startling event.",
+      "misconception": "Treat a calm later recap or an unrelated startled blurt the same as a contemporaneous excited utterance.",
+      "dependsOn": [],
+      "verification": "Pier 9 signaler act contrasts stressed on-scene shouts with calm later recaps and unrelated outbursts."
+    },
+    {
+      "id": "K7",
+      "section": "803(6)(A)–(E)",
+      "statement": "A routine business record requires a knowledgeable near-time source, regular making and keeping, qualified foundation, and trustworthiness.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "Docket facts establish the custodian foundation or identify a specific defect such as litigation preparation or unsigned erasure.",
+      "misconception": "Admit a post-incident lawsuit reconstruction because it has a port stamp, or reject a properly established routine log.",
+      "dependsOn": [],
+      "verification": "Pier 9 archivist act contrasts routine torque logs with lawsuit reconstructions and altered sheets."
+    },
+    {
+      "id": "K8",
+      "section": "805",
+      "statement": "Each layer in combined hearsay needs its own basis for admission; a qualified routine log does not cure an unprivileged quoted remark.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "Docket facts specify the duty or exception status of both the recorder and the quoted speaker.",
+      "misconception": "Assume routine logging automatically admits an anonymous bystander note copied into the log.",
+      "dependsOn": [],
+      "verification": "Pier 9 archivist act contrasts a logged anonymous note with a logged excited outcry."
+    },
+    {
+      "id": "K9",
+      "section": "702(a)–(d)",
+      "statement": "Expert opinion requires relevant qualifications, sufficient facts or data, and a reliable method reliably applied to the material at issue.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "The docket qualifies the analyst for crane telemetry timing and flags explicit scope, data, or validation defects.",
+      "misconception": "Accept any technical estimate from a qualified expert without checking scope, data, or validation.",
+      "dependsOn": [],
+      "verification": "Pier 9 analyst act contrasts validated timing checks with unvalidated extrapolation and out-of-scope diagnosis."
+    },
+    {
+      "id": "K10",
+      "section": "901(a), (b)(1), (9)",
+      "statement": "A proponent must offer evidence sufficient to support a finding that an exhibit is what they claim it is.",
+      "kind": "skill",
+      "sourceId": "federal-rules-of-evidence",
+      "boundary": "simplified",
+      "boundaryNote": "Witness identification or checksum-verified system exports satisfy 901; unlinked crops and bare filenames fail. Sustaining Exhibit 18A admits full Exhibit 18B.",
+      "misconception": "Treat a bare filename or anonymous video crop as sufficient authentication.",
+      "dependsOn": [],
+      "verification": "Pier 9 Exhibit 18A/18B authentication ruling and verdict record."
+    }
+  ]
+}
